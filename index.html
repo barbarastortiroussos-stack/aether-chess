@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -16,6 +17,16 @@
 
         <section class="game-info">
             <span id="turn">Turno: Brancas</span>
+            <span id="cpu-status" aria-live="polite">Aether AI: aguardando</span>
+        </section>
+
+        <section class="difficulty-control">
+            <label for="difficulty">Dificuldade da CPU</label>
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium" selected>Medium</option>
+                <option value="hard">Hard</option>
+            </select>
         </section>
 
         <div id="board" class="board"></div>
